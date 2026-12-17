@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" role="img" aria-labelledby="ul-title">
+<title id="ul-title">Kart C, still on lap 1, after a U-Turn: crossing the start line the first time does not count; it must drive on round a whole lap to the start line again, 1.4 laps.</title>
+<defs>
+<pattern id="ul-cq" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#fff"/><rect width="3.5" height="3.5" fill="#111"/><rect x="3.5" y="3.5" width="3.5" height="3.5" fill="#111"/></pattern>
+<marker id="ul-ar-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9a3ff"/></marker>
+<g id="ul-kart"><rect x="-17" y="-10" width="30" height="20" rx="5"/><path d="M13 -7L22 0L13 7z"/></g>
+</defs>
+<rect width="960" height="150" fill="#2b2e33"/>
+<g font-size="13" fill="#eceef0" font-family="Inter, Arial, sans-serif">
+<text x="24" y="24" font-size="15" font-weight="600">After a U-Turn</text>
+<rect x="120" y="62" width="720" height="36" fill="#474c53"/><path d="M120 80H840" stroke="#fff" stroke-dasharray="14 12" opacity=".6"/>
+<rect x="106" y="62" width="14" height="36" fill="url(#ul-cq)"/><rect x="477" y="62" width="6" height="36" fill="#fff" opacity=".45"/>
+<text x="98" y="85" text-anchor="end">Finish</text>
+<use href="#ul-kart" transform="translate(624 80) scale(-1 1)" fill="#c9a3ff"/><text x="626" y="84" text-anchor="middle" fill="#111" font-weight="600">C</text>
+<path d="M598 48H128" stroke="#c9a3ff" stroke-width="2.5" marker-end="url(#ul-ar-purple)"/><text x="362" y="38" text-anchor="middle">1.4 laps</text>
+<g fill="#b5bbc2" text-anchor="middle"><text x="120" y="122">Start line, again</text><text x="480" y="122">Start line: passing</text><text x="480" y="140">it here doesn't count</text><text x="840" y="122">Lap 1 line</text></g>
+</g>
+</svg>
